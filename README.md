@@ -7,7 +7,7 @@ Objectives
 3.	รู้จัก digitalWrite
 4.	รู้จัก pinMode
 5.	รู้จัก delay
-6.	iู้จัก built-in LED
+6.	รู้จัก built-in LED
 
 
 Hardware
