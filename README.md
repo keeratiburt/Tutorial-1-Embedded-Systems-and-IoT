@@ -34,7 +34,8 @@ Instruction
 8. เลือกบอร์ดที่เรากำลังใช้งาน ดังรูป <br>
 ![asdfasdf](https://user-images.githubusercontent.com/125423996/218939893-fdf3ef3b-da7b-40d5-90e0-891c3fdd2c4d.JPG) <br>
 
-
+9. ก๊อปปี้โค้ดจากไฟล์ BUILTIN_LED หรือโหลดไฟล์และกด upload เพื่ออัพโหลดโค้ดลงไปยังบอร์ด ESP32
+10. ดูผลลัพธ์ที่ LED บนบอร์ด
 --------------------
 การติดตั้งโปรแกรม สำหรับ ESP8266
 1. ตั้งค่า Arduino IDE ได้จากเว็บไซต์ https://www.arduino.cc/en/software
